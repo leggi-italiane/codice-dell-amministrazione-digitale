@@ -68,6 +68,7 @@
 - [Art. 55. · Consultazione delle iniziative normative del Governo](art-055.md)
 - [Art. 56.](art-056.md)
 - [Art. 57. · Moduli e formulari](art-057.md)
+- [Art. 57-bis. · (Indice degli indirizzi delle pubbliche amministrazioni).](art-057-bis.md)
 - [Sezione II Fruibilita' dei dati](altro/chp_X.md)
 - [Art. 58. · Modalita' della fruibilita' del dato](art-058.md)
 - [Art. 59. · Dati territoriali](art-059.md)
