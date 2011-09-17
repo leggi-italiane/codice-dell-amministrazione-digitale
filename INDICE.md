@@ -108,7 +108,7 @@
 - [Art. 78. · Compiti delle pubbliche amministrazioni nel Sistema pubblico di connettivita'](art-078.md)
 - [Art. 79. · Commissione di coordinamento del Sistema pubblico di connettivita'](art-079.md)
 - [Art. 80. · Composizione della Commissione di coordinamento del sistema pubblico di connettivita'](art-080.md)
-- [Art. 81.](art-081.md)
+- [Art. 81. · Ruolo del DigitPA](art-081.md)
 - [Art. 82. · Fornitori del Sistema pubblico di connettivita'](art-082.md)
 - [Art. 83. · Contratti quadro](art-083.md)
 - [Art. 84. · Migrazione della Rete unitaria della pubblica amministrazione](art-084.md)
