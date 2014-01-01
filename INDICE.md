@@ -85,6 +85,7 @@
 - [Art. 61. · Delocalizzazione dei registri informatici](art-061.md)
 - [Art. 62. · (Anagrafe nazionale della popolazione residente - ANPR).](art-062.md)
 - [art. 62-bis](art-062-bis.md)
+- [Art. 62-ter. · (Anagrafe nazionale degli assistiti).](art-062-ter.md)
 - [Sezione III Servizi in rete](altro/chp_XI.md)
 - [Art. 63. · Organizzazione e finalita' dei servizi in rete](art-063.md)
 - [Art. 64. · Modalita' di accesso ai servizi erogati in rete dalle pubbliche amministrazioni](art-064.md)
