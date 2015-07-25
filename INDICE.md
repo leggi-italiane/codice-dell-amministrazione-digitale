@@ -72,7 +72,7 @@
 - [Art. 50. · Disponibilita' dei dati delle pubbliche amministrazioni](art-050.md)
 - [Art. 50-bis. · (Continuita' operativa)](art-050-bis.md)
 - [Art. 51. · Sicurezza dei dati, dei sistemi e delle infrastrutture delle pubbliche amministrazioni](art-051.md)
-- [Art. 52. · (Accesso telematico e riutilizzo dei dati delle pubbliche amministrazioni).](art-052.md)
+- [Art. 52. · Accesso telematico e riutilizzo dei dati delle pubbliche amministrazioni).](art-052.md)
 - [Art. 53. · Caratteristiche dei siti](art-053.md)
 - [Art. 54. · (Contenuto dei siti delle pubbliche amministrazioni).](art-054.md)
 - [Art. 55. · Consultazione delle iniziative normative del Governo](art-055.md)
