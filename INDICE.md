@@ -64,7 +64,6 @@
 - [Art. 45. · Valore giuridico della trasmissione](art-045.md)
 - [Art. 46. · Dati particolari contenuti nei documenti trasmessi](art-046.md)
 - [Art. 47.](art-047.md)
-- [Art. 48. · (Posta elettronica certificata)](art-048.md)
 - [Art. 49. · Segretezza della corrispondenza trasmessa per via telematica](art-049.md)
 - [X](altro/chp_X.md)
 - [Art. 50. · Disponibilita' dei dati delle pubbliche amministrazioni](art-050.md)
