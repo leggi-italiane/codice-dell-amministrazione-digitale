@@ -1,6 +1,6 @@
 ## Art. 3-bis. · Identita' digitale e Domicilio digitale
 
-01. Chiunque ha il diritto di accedere ai servizi on-line offerti dai soggetti di cui all'articolo 2, comma 2 ..., tramite la propria identita' digitale e anche attraverso il punto di accesso telematico di cui all'articolo 64-bis.
+01. Chiunque ha il diritto di accedere ai servizi on-line offerti dai soggetti di cui all'articolo 2, comma 2, tramite la propria identita' digitale e anche attraverso il punto di accesso telematico di cui all'articolo 64-bis.
 
 1. I soggetti di cui all'articolo 2, comma 2, i professionisti tenuti all'iscrizione in albi ed elenchi e i soggetti tenuti all'iscrizione nel registro delle imprese hanno l'obbligo di dotarsi di un domicilio digitale iscritto nell'elenco di cui agli articoli 6-bis o 6-ter.
 
@@ -24,6 +24,6 @@
 
 4-quater. Le modalita' di predisposizione della copia analogica di cui ai commi 4-bis e 4-ter soddisfano le condizioni di cui all'articolo 23, comma 2-bis, salvo i casi in cui il documento rappresenti, per propria natura, una certificazione rilasciata dall'amministrazione da utilizzarsi nei rapporti tra privati.
 
-4-quinquies. Fino all'adozione delle Linee guida di cui all'articolo 3-bis, comma 1-ter, e alla realizzazione dell'indice di cui all'articolo 6-quater, e' possibile eleggere il domicilio speciale di cui all'articolo 47 del Codice civile anche presso un domicilio digitale diverso da quello di cui al comma 1-ter. In tal caso, ferma restando la validita' ai fini delle comunicazioni elettroniche aventi valore legale, colui che lo ha eletto non puo' opporre eccezioni relative alla forma e alla data della spedizione e del ricevimento delle comunicazioni o notificazioni ivi indirizzate.
+4-quinquies. Fino all'adozione delle Linee guida di cui al comma 1-ter del presente articolo e alla realizzazione dell'indice di cui all'articolo 6-quater, e' possibile eleggere il domicilio speciale di cui all'articolo 47 del Codice civile anche presso un domicilio digitale diverso da quello di cui al comma 1-ter. In tal caso, ferma restando la validita' ai fini delle comunicazioni elettroniche aventi valore legale, colui che lo ha eletto non puo' opporre eccezioni relative alla forma e alla data della spedizione e del ricevimento delle comunicazioni o notificazioni ivi indirizzate.
 
 5. Dall'attuazione delle disposizioni di cui al presente articolo non devono derivare nuovi o maggiori oneri a carico della finanza pubblica.
