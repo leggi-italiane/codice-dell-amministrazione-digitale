@@ -15,3 +15,5 @@
 7. L'AgID, con proprio regolamento, disciplina le procedure di contestazione, accertamento, segnalazione e irrogazione delle sanzioni per le violazioni di cui alla presente disposizione.
 
 8. All'attuazione della presente disposizione si provvede con le risorse umane, strumentali e finanziarie gia' previste a legislazione vigente.
+
+8-bis. Le disposizioni del presente articolo trovano applicazione in tutti i casi in cui l'AgID esercita poteri sanzionatori attribuiti dalla legge
