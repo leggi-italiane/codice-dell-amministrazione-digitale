@@ -89,7 +89,7 @@
 - [Sezione III Identita' digitali, istanze e servizi online](altro/chp_XII.md)
 - [art. 64](art-064.md)
 - [Art. 64-bis. · (Accesso telematico ai servizi della Pubblica Amministrazione)](art-064-bis.md)
-- [Art. 64-ter. · (Piattaforma di gestione deleghe).](art-064-ter.md)
+- [Art. 64-ter. · (Piattaforma di gestione deleghe)](art-064-ter.md)
 - [Art. 64-quater. · (Sistema di portafoglio digitale italiano - Sistema IT-Wallet)](art-064-quater.md)
 - [Art. 65. · Istanze e dichiarazioni presentate alle pubbliche amministrazioni per via telematica](art-065.md)
 - [](altro/chp_XIII.md)
